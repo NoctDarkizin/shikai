@@ -1,3 +1,4 @@
+<img width="1342" height="632" alt="Shikai_tela_inicial" src="https://github.com/user-attachments/assets/e1eaff5e-5416-474e-b3eb-59fdee67c2d3" />
 
 # 視 Shikai
 
@@ -17,6 +18,9 @@ Um assistente pessoal multimodal **zero-build** (um único arquivo `index.html`)
 * **Histórico de conversas & Comandos `/`:** barra lateral retrátil com busca, renomear, excluir e exportação em `.md`, além de paleta de comandos rápidos (`/tela`, `/live`, `/nova`, `/exportar`, `/modelo`, `/tema`, `/config`, `/skill`, `/plugin`, `/limpar`) acessível por `/` ou `Ctrl+K`.
 * **Uso & Tokens:** painel estilo dashboard com tokens de entrada, saída, hoje, sessões, mensagens, modelos mais usados e cota/limite configurável.
 * **Segurança (Cofre AES-GCM 256-bit):** criptografia local via Web Crypto API com senha mestra (PBKDF2) e **Modo Sessão Volátil** (chaves apenas em memória).
+
+<img width="1346" height="631" alt="Shinka_Configurações_Tokens" src="https://github.com/user-attachments/assets/48687fe1-581c-4f2c-ac6f-e6ef0e06fad3" />
+
 
 ---
 
@@ -38,6 +42,9 @@ Um assistente pessoal multimodal **zero-build** (um único arquivo `index.html`)
 * Este projeto é **100% client-side** (*Bring Your Own Key*) — nenhuma chave fica embutida no HTML e todos os dados (`localStorage` / `sessionStorage`) ficam exclusivamente no navegador de cada usuário.
 * As requisições vão diretamente do navegador para os endpoints oficiais dos provedores configurados.
 * Como em qualquer aplicativo puramente HTML sem backend próprio, recomenda-se **sempre configurar limites de gastos/cota** no painel da sua API e nunca publicar o arquivo contendo chaves dentro do código.
+
+<img width="1345" height="633" alt="Shinkai_Segurança" src="https://github.com/user-attachments/assets/1723ed55-4609-4e13-9199-94ca958acefb" />
+
 
 ---
 
