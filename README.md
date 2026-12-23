@@ -31,10 +31,6 @@ Um assistente pessoal multimodal **zero-build** (um único arquivo `index.html`)
 3. *(Opcional)* Ative uma senha mestra em **Configurações → Segurança** para criptografar suas chaves localmente.
 4. Digite no chat, anexe arquivos com **`+`**, compartilhe sua tela clicando em **Tela** ou clique em **Live** para conversar por voz em tempo real.
 
-> **Dica:** para uma demonstração melhor no repositório, substitua este aviso por um GIF ou vídeo curto (15–20s) mostrando a troca de temas, a prévia da tela e o modo Live ou um plugin em ação.
-
----
-
 ---
 
 ## Segurança & Privacidade (BYOK)
